@@ -1,0 +1,10 @@
+Ahmad,0.300
+Lee,0.275
+Khan,0.315
+Garcia,0.290
+Patel,0.325
+Chen,0.280
+Brown,0.260
+Davis,0.305
+Nguyen,0.310
+Wilson,0.285
