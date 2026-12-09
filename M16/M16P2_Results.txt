@@ -1,0 +1,2 @@
+First exam: 80.00 | Second exam: 90.00 | Total score: 84.00
+First exam: 100.00 | Second exam: 75.00 | Total score: 90.00
