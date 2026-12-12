@@ -1,0 +1,35 @@
+Shoe Inventory Tracker | Test results
+
+Test                                         Expected        Actual
+Empty inventory                              Empty           Empty
+Menu choice 7                                Rejected        Rejected
+Quantities 0 and bad                         Retry           Retry
+Add three rows and restock M11 by one        9 pairs         9 pairs
+Search vans (lowercase)                      5 pairs         5 pairs
+Search Jordan                                No match        No match
+Add two red Converse pairs                   11 pairs        11 pairs
+Delete row 0                                 Rejected        Rejected
+Cancel deletion of row 4                     11 pairs        11 pairs
+Confirm deletion of row 4 and restart        9 pairs         9 pairs
+
+Console output after restarting and choosing View, then Quit
+
+SHOE INVENTORY
+1. Add pairs
+2. View inventory
+3. Find a shoe
+4. Delete an inventory row
+5. Quit
+Choose 1-5: Row  Style                    Color          Size      Pairs
+1    Vans Old Skool           Black          M10           3
+2    Nike Air Force 1         White          W8            4
+3    Vans Old Skool           Black          M11           2
+Total pairs: 9
+
+SHOE INVENTORY
+1. Add pairs
+2. View inventory
+3. Find a shoe
+4. Delete an inventory row
+5. Quit
+Choose 1-5: Goodbye!

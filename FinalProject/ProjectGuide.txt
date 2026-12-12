@@ -1,0 +1,39 @@
+Shoe Inventory Tracker
+Ayaan Ahmad | CIS 106 | Final Project
+
+At a shoe store, knowing we have five pairs of a shoe doesn't tell me
+whether we have the size a customer wants. I designed this program so
+an employee can look up a style and see which colors and sizes are
+available and how many pairs are in stock.
+
+How to use it
+Open ShoeInventory.py in Spyder and press F5. Type a menu number in the
+console and press Enter. The included Inventory.csv contains fictional
+practice inventory. Keep it in the same folder as the program.
+
+1  Add pairs. Enter the brand and model together, then the color, size
+   and number of pairs received. Use a consistent size label such as W8
+   or M10.5. Entering the same style, color and size adds to its count.
+2  View all shoes and the total number of pairs in stock.
+3  Find shoes by entering part of the brand or model. The total here
+   counts only the matching pairs.
+4  Delete a whole row when a size sells out or a record is incorrect.
+   Use the row number shown in the delete menu. Check the details and
+   confirm with y. To correct a count, delete the row and add it again
+   with the correct quantity.
+5  Quit. Each confirmed change is already saved in Inventory.csv.
+
+How the program works
+Input     Menu choice, style, color, size, quantity, search or row number.
+Process   main() loads a list of dictionaries. Each dictionary represents
+          one style, color and size. A loop calls menu() until the user
+          quits. The selected function updates, displays or searches the
+          list. The program checks quantities and asks before deleting.
+Output    The console displays inventory, totals and search results.
+          The CSV file stores the current inventory between runs.
+
+Demonstration with the included data
+View inventory to see 3 rows and 9 pairs. Search for vans, then Jordan.
+Add Converse Chuck Taylor, Red, W7, 2. View the new total of 11.
+Delete row 4 after checking it is the red Converse. Confirm with y.
+Quit and reopen the program. View inventory to verify 9 pairs again.
